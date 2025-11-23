@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+}
+
+canvas#bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: #0d1b2a;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 480px;
+    margin: 100px auto;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.15);
+    animation: fadeIn 1.5s ease;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+    animation: glow 2.5s infinite alternate;
+}
+
+.text {
+    font-size: 18px;
+    line-height: 1.6;
+    animation: slideIn 1.8s ease;
+}
+
+.signature {
+    margin-top: 20px;
+    font-size: 17px;
+    opacity: 0.8;
+    font-style: italic;
+    animation: fadeIn 2.5s ease;
+}
+
+/* Animasyonlar */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to   { text-shadow: 0 0 25px #ffea00; }
+}
